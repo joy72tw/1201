@@ -1,0 +1,22 @@
+---
+import BaseLayout from "./BaseLayout.astro"
+const {frontmatter} = Astro.props
+---
+<BaseLayout>
+    <h2 class="text-3xl font-bold test-center mb-2">{frontmatter.title}</h2>
+    <div class="text-center text-sm text-slate-400 mb-8">
+        <div>{frontmatter.pubDate.slice(0.10)}</div>
+        <div>{frontmatter.author}</div>    
+    </div>
+    <div class="flex gap-2 justify-center mb-6">
+        {
+            frontmatter.tags.map((tag:any) => <Tag tag={tag} />)
+        }
+    </div>
+    <a href="/">文章列表</a>
+</BaseLayout>
+<style is:global>
+    h1{
+        color: #fa0;
+    }
+</style>

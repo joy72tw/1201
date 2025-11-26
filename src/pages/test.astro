@@ -1,0 +1,58 @@
+---
+import '../styles/global.css'
+const tile = '123部落格'
+const list = [
+	'apple','banana','cat','dog','ent'
+]
+const obj = {
+	name: 'john',
+	mail: 'joy72.tw@gmail.com'
+}
+const posts = [
+	{
+		tiltle:'文章一'.
+		author:'john',
+		pubDate:'2025-11-10'
+	},
+	{
+		tiltle:'文章二'.
+		author:'john',
+		pubDate:'2025-11-11'
+	},
+	{
+		tiltle:'文章三'.
+		author:'john',
+		pubDate:'2025-11-12'
+	}	
+]
+---
+
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<meta name="viewport" content="width=device-width" />
+		<meta name="generator" content={Astro.generator} />
+		<title>Astro</title>
+		<!-- <link rel="stykesheet" href="/style.css"> -->
+		<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>  
+		
+	</head>
+	<body>
+		<h1>{title}</h1>
+	
+		<ul>
+			{
+				list.map((item:any) => <div>{item}</div>) 
+			}
+		</ul>
+		<div>
+			{
+				// posts.map(function(post){return post.title})
+				posts.map((post:any) => post.tiile)
+			}
+		</div>
+		<a href="/about">About</a>
+		<a href="/contact">Contact</a>
+	</body>
+</html>
